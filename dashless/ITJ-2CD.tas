@@ -118,15 +118,36 @@ console rmx2 "Into The Jungle/ch2"
   17,R,J
   21,R
   15,R,U,Z
+   8,L
+   1,R
+  15,R,U,X
+  15,R,D,C
+  48,R,J
+  19,R,U,Z
+  10,L,G
+   1
+   1,J
+  11,L,J
    9,L
-  10,R,U,X
+   1,J
+   1,J
    5
-  14,R,D,C
-  40,R,J
-  15,Z
-   4,R
-  13,U,X
-  22,R,J
+   1,L
+   3
+   1,L,J,G
+   4,J
+   2,R,J
+   1,J
+   1,R,J
+   1,J
+   1,R,J
+   1
+   1,R
+   1,R
+   1,L
+   1,K,G
+   1,R
+  29,R,J
   14,R,D,X
   61,R,J
   20,R,U,Z
@@ -147,7 +168,7 @@ console rmx2 "Into The Jungle/ch2"
    3,R,K,G
   16,R
   10,L,G
- 168,G
+ 102,G
    5,U,G
   21,R,J
    1,J
