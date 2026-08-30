@@ -2,9 +2,8 @@ console load "Into The Jungle/ch1"
    1
 
 #Start
-  66
-
 #lvl_a_01
+  66
    5,R
    1,R,J
   15,R
@@ -20,45 +19,38 @@ console load "Into The Jungle/ch1"
   11,R,J
    5,R
    2,R,J
-  12,K,G
-   6,J,G
+   1,J,G
+   6,R,J
+   1,L,J
    1,K,G
-   9,R,K
-   1,K
-   1,L,K
-  13,R,J,G
-   3,L,J
-   1,K
+   3,L,K
    1,R,K
+   1,J,G
+   3,R,K
    1,L,K
+   1,J,G
+   3,L,J
+   1,J
+   1,L,J
+   1,R,J
+   1,R,K,G
+  55,R,J,G
+   9,R,D
+   1,R,J
    1,L
+  14,R,D
+   1,R,J
+   1,R,K,G
+   1,R,J,G
    1,R
-   7,R,K
+   1
+   9,R
+   1,R,J
   10,R
-  12,R,D
-   1,R
-   7,R,D
-   5,D
-   1,R
-   3,R
-   1,R,J,G
-   1,R,K,G
-   1
-   4,R
-   2,R,J
-   3,R
-   1
-   2,R
-   1,R,J
-   1,R,K,G
-   1,R,J,G
-  11,R
-   1,R,J
-   8,R
   40
 
 #lvl_a_02
-   6,R
+  15,R
   25,R,J
   15,R,U,X
   11,R
@@ -67,8 +59,9 @@ console load "Into The Jungle/ch1"
    1,L,J
    1,K,G
    1,L,K
-   4,K
+   3,K
    1,L,K
+   1,K
    1,R,K
    1,R,J,G
   20,R,K,G
@@ -192,12 +185,15 @@ console load "Into The Jungle/ch1"
    1,J
    9,R,J
    1,R,K,G
-  11,R,J,G
-  49,R
-  28,R,J
-   2
+   9,R,K
+   1,R,J,G
+  11,R,J
+  36,R
+  12,R,D,K
+   5,R,K
+  30,R,J
    1,R,K,G
-  14,R,K
+  13,R,K
    1,L,K
    1,L,J,G
    6,J,G
@@ -232,135 +228,59 @@ console load "Into The Jungle/ch1"
    2,R
   40
 
-#lvl_b_01 (0)
+#lvl_b_01
    3,R
    2,R,J
   15,R,U,X
-  13,R
-  20
-   6,L
-   3,L,J
-  15,J
-  14,U,X
-   3,R,J
-   3,L,J
-  11,L
-   1,G
-   1,J,G
-   1,K
-   8,L,J,G
-   3,R,J
-   1,L,J
-   2,K,G
-   1,R,K
-   1,L,J,G
-   7,L,J
-   1,J
-   8,L,J
-   1,L,K,G
-  10,L
-  40
-#lvl_h_01
-   3,L
-   1,L,J
-  14,L
-   1,L,J
-  14,L
-   1,L,J
-  31,L
-  31,L,J
-  18,L
-   1,L,J
-  13,L
-   5,L,J
-  23,L
-  17,L,D
-   2,L
-   1,L,J
-   1,L,K
-   1,L,J
-   1,L,K
-   1,L,J
-   1,L,K
-   1,L,J
-   1,L,K
-   1,L,J
-   6,L
-   1,L,K
-   1,L,J
-   1,L,K
-   1,L,J
-   1,L,K
-   6,L,J
-   5,L
-   1,J
-   9
-   1,J
-   3,R
-   1
-  14,R
-   1,R,J
-   1,R,K
-   1,R,J
-   1,R,K
-   1,R,J
-   1,R,K
-   1,R,J
-   1,R,K
   20,R
+   1,J
+   4,R,J
+   8,R
+   2,R,J
+   1,R
    1,R,J
-   1,R,K
-   1,R,J
-   1,R,K
-   1,R,J
-   1,R,K
-   1,R,J
-   1,R,K
-   1,R,J
-   3,R
-   1,R,J
-   1,R,K
-   1,R,J
-   2,R,K
-  11,R
-   1,R,D,J
-  14,R
-   1,R,J
-  13,R
-   1
-   1,R,J
-   2,J
-  40
-
-#lvl_b_01 (1)
-  12,R,J,G
-  12,R,K,G
-  11,R,J,G
-   1,R,G
-   8,R,K,G
+   2,R
+  22,R,J
+  17,U,X
+  25,R,J
    1,K,G
-   1,G
+   8,R,K
+  19,R,J,G
+  11,R,K,G
+   8,R
+   1,R,J
+   7,R
    1,R,J,G
-   4,L,J
-   7,R,J
+   1,R,K,G
+  10,R
+   1,R,J
+   5,R
   40
 
 #lvl_b_02
-   4,R,J
-   1,L,K,G
-  11,R,K,G
-   2,R
-   1,L,J,G
+   9,R
+  11,R,J
+  25,R
+   1,R,J,G
+   1,R,K,G
+  14,R
    1,R,J
-   3,R
-   1,L
-   1,L,J,G
-   4,R
-   1
-  13,R,J
-   9,R,K,G
-   4,R,J
-  12,R,K
+  18,R
+   1,R,J
+  14,R
+  10,R,J
+   6
+   6,J
+   7,R,J
+   2,J
+  15,U,X
+   4
+   9,K,G
+   1,R,J,G
+   8,R,K,G
+   4,R,J,G
+  11,R,K
+   6,R,J,G
   40
 
 #lvl_b_05
@@ -511,28 +431,43 @@ console load "Into The Jungle/ch1"
   11,R
   27,R,J
    9,R
-   5,R,D
+  11,R,D
+   1,R
+  14,R,D
+   1,L,D
+   1,J
+   2,K,G
+   7,R,K
+   7,R
    1,R,J,G
    1,R,K,G
-  31,R
+   9,R
   40
 
 #lvl_b_10
-   8,R
-   1,R,J
+   3,R
+   3,R,J
+   1,R,K,G
+  26,R,J,G
+   3,J
    2,R,K,G
-  11,R
-  24,R,J
-   2,J
-   8,R,K,G
-  17,R,J,G
+   2,L,K
+   7,R,K
+   5,R
+   1,R,J,G
+   1,J
+   6,R,J
+   1,R
    6
-  31,R
+  30,R
+   1
    1,R,J
    1,R,K,G
    1,R,J,G
   11,R
-  13,R,J
+   1,R,J
+   1,J
+  11,R,J
    1,R,K,G
    4,L,K
    2,R,K
@@ -581,7 +516,6 @@ console load "Into The Jungle/ch1"
   13,R,Z
    1,R,J
   40
-
 #lvl_b_12
    6,R
   19,R,J
@@ -782,15 +716,14 @@ console load "Into The Jungle/ch1"
   11,R,J
   24,R,K
    1,R,J,G
-   5,R,K,G
-   7,L,K
-   4,L,J,G
-   8,J
-  10,K,G
+  14,R,J
+   6,L,K,G
+   3,K
+   3,L,K
+   9,J,G
+   1,R,K,G
+  72,R,J,G
    1,R,K
-  71,R,J,G
-   1,R
-   1,R,J
   14,R
    1,R,J
   14,R
@@ -911,12 +844,11 @@ console load "Into The Jungle/ch1"
   11,R,J
   19,R
    6
-  14,R,J
-  13,U,X
-   7,R,J,G
-  10,R
-   1,R,J
-  10,R
+  11,R,J
+  15,U,X
+   6,R
+   1,R,J,G
+  35,R,K,G
    3
   15,R,X
   38,R
@@ -924,7 +856,7 @@ console load "Into The Jungle/ch1"
   23,R,J
   15,R,U,X
    3,R
-  11,R,J
+  10,R,J
    1,R,K,G
    2,R,J,G
   23,R
@@ -1254,75 +1186,70 @@ console load "Into The Jungle/ch1"
    2,R
    1,R,J
   13,R
-   2,L,D
-   1,L
-   1,J
-  27,R
-  16
-   1,J
+   3,L,D
+   6,R,J
+  24,R
    6
-   9,L
-   1,L,D
-   1,L
-   4,Z
-   2,R,J
+  25,R,J
    2,R
-   1,R,J
-   2,R
-   1,D
-  24,R,J
-   3,R,K,G
-   1,R,G
-   6,R,J,G
-  10,R
+  14,R
+  15,R,U,X
+  13,R
+   7,R,G
    1,R,J,G
-   3,R,K,G
-   7,R
+  12,R,K,G
    1,R,J
-   2,R
+   1,R
+  20,R,J
+   2
+   2,R,D
+   1,R,K,G
+   1,R,J,G
+  18,R
+   3,R,D
+   1,R,J
+   6,R
   40
 
 #lvl_d_11
-  16,R,D
-   2,R
-   6,R,D,J
-   3
-   2,R
-   1,R,J,G
-   1,R,K,G
-   1,R
+   8,R
+   1,R,J
+  30,R
+   5,R,J
+   8,R
+   6,R,J
+   9,K,G
+   5,R,K
+   6,J,G
+   8,R,J,G
+   7,R,K,G
+  16,R
    1
-   4,R,J,G
-   3,R
-   2,R,J
-   3,R
-   2,R,J
-   5,R
-   1,R,J
-  10,R
-   1,R,J,G
-   1,R,K,G
-  18,R
-   1,R,J,G
-   4,R,K,G
-   5,R
-  31,R,J
-   4,R,D
    1,R
-   1,R,D
-  11,J
-   9,R
-   1,R,J
+   7,D
+   6,R,D
    5,R
+  28,R,J,G
    1,R,K,G
   11,R,J,G
-  12,L,K,G
-   3,J,G
-   1,L,J
-   2,R,J
-  29,R,K,G
-   1,R,J
-  24,R
+  22,R
+  13,R,D
+   1,R,K,G
+   1,R,J,G
+  19,R,D
+  23,R,J
+   3
+   5,R,J
+  15,R,U,X
+  25,R,J
+   1,R,K,G
+   5,R,K
+   1,L,J,G
+   2,L,K,G
+   3,R,K
+  30,R,J,G
+   1,R,K
+  23,R
   40
 
 #lvl_d_12
@@ -1386,19 +1313,26 @@ console load "Into The Jungle/ch1"
   40
 
 #lvl_d_13
-   2,R,D
-   1,D
-  23,R,D
-   1,R,J,G
-   1,R,K,G
-  29,R,D
-   7,R
-   1,R,J
-  14,R
-   1,R,J
+  43,R,D
+  11,R,J
+  16,R
+   1
    1,R
    1
-  21,R
+   1,R
+   1
+   1,R
+   1
+   1,R
+   1,R,J
+   1,R,K,G
+   1,R,J,G
+  11,R
+   2,R,J
+   6,R
+  13,R,K
+   1
+   1,R
    1,R,J
    1,R,K,G
    2,R,J,G
@@ -1420,4 +1354,4 @@ console load "Into The Jungle/ch1"
    1,S
    1,D,J
   18
-ChapterTime: 2:50.340(10020)
+ChapterTime: 2:48.691(9923)
