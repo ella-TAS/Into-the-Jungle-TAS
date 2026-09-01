@@ -215,7 +215,6 @@ read, ITJ-4AD, Start, lvl_a_02
   12,L,J
   10,K,G
   43
-
 read, ITJ-4AD, lvl_a_07, lvl_a_12
 
 #lvl_a_12
@@ -369,7 +368,6 @@ read, ITJ-4AD, lvl_a_07, lvl_a_12
    7,R
    2,R,D
   40
-
 #lvl_b_02 (1)
   37,R,D
   11,R,J
@@ -470,7 +468,6 @@ read, ITJ-4AD, lvl_a_07, lvl_a_12
   37
 
 read, ITJ-4AD, lvl_b_04, lvl_b_07
-
 #lvl_b_07 (0)
    9,L
    1,L,J
@@ -571,53 +568,25 @@ read, ITJ-4AD, lvl_b_04, lvl_b_07
   26,L
    8,L,D
   11,D
-   8,L,D
+   7,L,D
    4,Z
-   4,L,J
-   9,L
-   6,R
-  28,R,D
-  11,Z
-   3
-  23,L,D
-  11,R,D
-   5,R,X
+   5,L,J
+  18,L,D
+  25,R,D
+   5,R
+   7,R,X
    1,R,J
-  15,R
-  42,R,J
-   1,R,K
-   4,R
-  43
-
-#lvl_b_09
-#  20,R
-#   8,R,D
-#   1,D
-#   1,R,D
-#   1,D
-#  15,D,X
-#   9,R
-#   7,R,D,J
-#   4,L,J
-#   1,R,J
-#   1,L,J
-#   1,R,J
-#   1,L,J
-#   1,L,K,G
-#Repeat, 8
-#   1,R,K
-#   1,L,K
-#EndRepeat
-#   2,R,K
-#   1,L,K
-# 1666.25
-#   1,J,G
-#   1,R,J
-#   1,K
-#  20,R,K
-# 1636.00
-# 1.5px away
+  26,R
+   5,R,J
+  22,R
+   1,R,J,G
   10,R
+   1,R,J
+   5,R
+  40
+#lvl_b_09
+   5,R
+   4,L
    8,D,X
   28,R,D
    1,R,J
@@ -631,10 +600,11 @@ read, ITJ-4AD, lvl_b_04, lvl_b_07
   17,R,D
    4,L,D
    9,R,J,G
-  24,R
-   1,R,D
+  20,R
+   2,L
+   2,R
    2,L,D
-   2,R,D
+   3,R,D
    1,R,J,G
    1,R,K,G
   14,R
@@ -983,56 +953,105 @@ read, ITJ-4AD, lvl_c_04, lvl_c_02 (2)
   12,K
    2,J
   40
-
 #lvl_c_07
-  27,L
-   1,L,J
-  13,L
-   1,L,J
-  14,L
-   6,L,J
-  11,L,G
-  50
-  12,J
+   5,R
+   1
+   1,R
+   1,J
    1,K,G
-  15,L,U,Z
-   4,L
-  13,L,J
-  17,L
-   4,L,D
+   1,L
+   1,L,J,G
+   1,L,K,G
+   1,L
+   1
+  14,L
+   9,L,J
+  13,L
+   1,G
+   1,R,J
+  21,R
+   1,R,J
+   6,L
+   1,R
+   1,L
+   2,R,J
+   3,R
+   2,R
+   7,R,Z
    1,L,J
-  27,L
-  12,L,J
-  31,R,J
-   2
-   9,R,J,G
-   9,R
-   1,R,J
-  24,R
-   1,R,J
-  15,R
-   9,Z
-   1,R,J,G
-  22,R
-   8,J
-   3
-  12,J
-  12,K
-  12,J
-  11,K
-   2
-   4,J
-  11
+   6
+   1,D,J
+   8,L,J
+   1,L
+   2,L,K,G
+   1
+   1,L
+   1,J,G
+   5,L,J
+   2,J
+   2,R,J
+   1,G
+  16,K,G
+  16,J,G
+   1,K
+   2,J,G
+  13,L,J
+   2,R,J
+   1,K
+   1,J,G
+   1
+   9,L
+   1,L,J,G
+  12,L
+   7,L,D,J
+  40,L
+   1
+   2,J,G
+   1,K
+   2,J,G
+  51,R,J
+   1,R,K,G
+   7,R,J,G
    7,L
-  14,L,D
-  11,R,D
+  15,R,D
    1,R,J
-  10,R
-   4
-   4,D
-   2,L,D
+   6,R
+   1,R,J
+   1,R,K,G
+   1,R,J,G
+   1,R
+   1
+   5,R
+   3,R,J
+   1,R
+   1,R,J
+   1,R,K
+  23,R,D
+   8,R,D,J
+   4,R
+   1,L
+   3
+Repeat, 6
+   1,J
+   1,K,G
+   2,R,K
+   1,J
+   1,K,G
+   2,L,K
+EndRepeat
+   1
+   1,J
+  15,L,D
+   1,D
+   1,L,D
+  18,D
+   8,R,D
+   1,R,J,G
+   4,R,K,G
+   8,R,D
+   4,L,D
+   5,D
   40
-
 #lvl_c_02 (4)
   10,L,D
    1,L,J
@@ -1042,9 +1061,10 @@ read, ITJ-4AD, lvl_c_04, lvl_c_02 (2)
    1,L,J
   10,L
    1,L,J
-   5,L
-  13,R
-  19,R,D
+   4,L
+  16,R,D
+   1,L,D
+  16,R,D
    5,D
    5,Z
    1,R,J
@@ -1189,4 +1209,4 @@ read, ITJ-4AD, lvl_c_12, lvl_d_13_outro
    1,S
    1,D,J
   18
-ChapterTime: 5:56.779(20987)
+ChapterTime: 5:56.813(20989)
