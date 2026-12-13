@@ -258,8 +258,9 @@ console load "Into The Jungle/ch1"
 
 #lvl_b_10
    2,R,J
-  13,R,Z
-  10,R,J
+  11,R,Z
+   6
+   6,R,J
    3,J
   12,U,X
   40
@@ -547,15 +548,14 @@ console load "Into The Jungle/ch1"
    2,R
   14,R,Z
    6
-   9,R,J
-   1,R,J
+  10,R,J
   15,U,X
    6,R,J,G
   10,R
    2,R,J
-  13,R
+  14,R
   15,R,X
-   7,R
+   6,R
   11,D
    5,R,D
    3,R
