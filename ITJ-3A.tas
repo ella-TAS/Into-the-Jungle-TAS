@@ -1,13 +1,4 @@
-#console, load, Into The Jungle/ch3, 4670, -787.51
-#play, Section Skyward, 37
-
-#console, load, Into The Jungle/ch3, 8173, -2311.78
-#play, Section Elevation, 37
-
-#console, load, Into The Jungle/ch3, 11878.7834339142, -4255.61774563789, 200.33264, 160
-#play, Section Remnants, 37
-
-console, load, Into The Jungle/ch3
+console load "Into The Jungle/ch3"
    1
 
 #Start
@@ -39,7 +30,7 @@ console, load, Into The Jungle/ch3
   40
 
 #lvl_a_02
-   1,R,J
+   1,R,K
    2,R
    2,R,J
    5,R
@@ -458,12 +449,13 @@ console, load, Into The Jungle/ch3
   15,L,J,G
   17,L,U,X
    1,L,J,G
-  15,L,K,G
-   9,U,X
+  13,L,K,G
+  10,U,X
   43
 
 #lvl_b_11
-   8
+   7,L
+   1
   16,R,J
    4,J
   16,U,X
@@ -1338,4 +1330,4 @@ console, load, Into The Jungle/ch3
    1,D,J
   18
 
-ChapterTime: 2:53.689(10217)
+ChapterTime: 2:53.672(10216)
