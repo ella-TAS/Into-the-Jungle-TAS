@@ -1,4 +1,4 @@
-console, rmx2, Into The Jungle/ch3
+console rmx2 "Into The Jungle/ch3"
    1
 
 #Start
@@ -188,36 +188,39 @@ console, rmx2, Into The Jungle/ch3
   24,R
   10,R,D
    1,R
-   1,R,D
-  14,R,Z
+   2,R,D
+  16,R,Z
+   3,R,J,G
+  19,R
+  14,L,D,X
    1,R,J
-   6,R
-   2,R,J
-   9,R
-  30,R,J
-   1,G
-  21,R,J,G
-  15,U,X
-  28,R
-  30,R,Z
-   1,G
-  53,R,J,G
-  15,R,U,X
-   9,R
-  10,L,G
-   3,R,J
-  17,R,G
-  21,R,J
-  15,R,X
-  13,R
-   1,L,G
-   3,D,G
-   2,G
-   5,R
-  10,L,G
-   1,R,J
-  17,R
-  15,R,J
+   5,R,D,X
+   3,R,J,G
+  12,R
+  14,R,J
+  13,R,X
+   1,R,J,G
+   7,R,K,G
+   2,R,G
+   4
+   1,R,J,G
+   9,R,J
+   1,R,K,G
+   6,R,K
+   2,K
+   4
+  15,R,D,X
+   1,R,J,G
+   4,R,K,G
+   3,K
+   1,R,J,G
+   1,R,K,G
+   4,L,K
+  15,L,D
+  21,R,D
+   5,J
+   9,R,J
+   1,L,J
   14,U,X
   36,R,J
   45,R,X
@@ -377,4 +380,4 @@ Endrepeat
    4,X
  135,L,D,X
 
-ChapterTime: 1:15.123(4419)
+ChapterTime: 1:12.624(4272)
