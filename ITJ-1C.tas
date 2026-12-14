@@ -1,52 +1,26 @@
-RecordCount: 2238
+RecordCount: 2388
 
-console, rmx2, Into The Jungle/ch1
+console rmx2 "Into The Jungle/ch1"
    1
 
 #Start
 #lvl_A_01
   61
+   1,R,J
   12,R,Z
    1,R,J
    4,R
   13,R,U,X
-  29,R,J
-   1,G
-  33,R,J,G
-   1,G
-  11,R,J,G
-  17,R
-   1,G
-   1,J,G
-   4,R,J
-   6,R
-   2,L,G
-   7,R,J
-   1,R,K
-   1,R,J
-   2,R
-  27,R,Z
-   1,R,G
-   5,R,J
-   5,R
-   1,R,J
-   1,R
-   1,R,J
-   5,R
-   2,R,J
-   1,R
-  22,R,J
-   2
-   1,J,G
-   1,J
-   1,L,J
-   1,R,J
-  13,R,K,G
-   1,J
-   2,L,J
-   1,J
-   7,L,J
-   5,R,K
+  17,R,J
+  14,R,X
+   1,R,J,G
+   1,R,K,G
+  16,R,K
+  23,R,J,G
+   3,R,G
+  11,R,K,G
+   4,R
+   8,R,K,G
   40
 
 #lvl_A_02
@@ -57,27 +31,28 @@ console, rmx2, Into The Jungle/ch1
    2,R
    2
    1,R,K,G
-   3,R
-   4
-  11,R,X
+   7,R
+  10,R,X
    9,R,J
    1,J
-   1,R,J
+   6,R,J
   18,U,X
   13,R,C
   27,R,J
    8,R
    7,D
-   2
+   1
+   1,R
    2,D
   15,R,D,X
   25,R
-  28
+  26
    9,L,D
    2,D
    1,R,J,G
-  13,J
-  19
+  13,J,G
+   3,R
+  16
   25,J,G
   12
    1,R
@@ -86,17 +61,18 @@ console, rmx2, Into The Jungle/ch1
    6,R,K,G
   11,K
    4,R
-   3
+   4
    5,R,X
-  25,R,J
+  26,R,J
   15,U,X
   20,R,D
    9,D
    3,L,D
   11,D
    3,L,D
+   1,J
   10,R,J
-  12,R
+  13,R
   14,R,D,X
    9,R,J
   10,R,Z
@@ -281,4 +257,4 @@ console, rmx2, Into The Jungle/ch1
    4,X
  135,D
 
-ChapterTime: 0:38.165(2245)
+ChapterTime: 0:36.159(2127)
