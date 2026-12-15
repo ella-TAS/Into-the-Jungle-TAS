@@ -24,18 +24,24 @@ console load "Into The Jungle/ch1"
    1
    1,R,J
    2,R,K,G
-  11,R
+   1
+   9,R
   40
 
 #lvl_a_02
-  20,R,J
+   1,R
+  18,R,D,J
+   1,R,J
   16,U,X
   18,R,J,G
    1,R,K,G
-  18,R,J,G
-   2,J
-   5,R,J
-   1,R
+  13,R,J,G
+   1,J
+   2,R,J
+   1,J
+   6,R,J
+   1,J
+   2,R,J
    9,L,Z
    1,R,J
    1
@@ -116,27 +122,27 @@ console load "Into The Jungle/ch1"
   11
    5,R,Z
    1,R,J
-   6,R,K,G
-   2,R
+   3,R,K,G
+   5,R
    1,R,J,G
-  13,R
-   4,R,J
+  11,R
+   7,R,J
+   5,R,U,X
   40
 
 #lvl_b_01
-   1,J
-  15,R,U,X
-   9
-   4,Z
+  10,R
+   7,R,Z
    1,R,J
-   5,R
-  10,R,J
+   4,R
+  11,R,J
   15,R,U,X
-   2,R
-  30
+   7,R
+  25
   10,R,X
   20,J
-  18,U,X
+  16,U,X
+   2,L
   26,R,J
    1,R
    1,R,J
@@ -880,4 +886,4 @@ console load "Into The Jungle/ch1"
    1,D,J
   18
 
-ChapterTime: 1:37.801(5753)
+ChapterTime: 1:37.682(5746)
