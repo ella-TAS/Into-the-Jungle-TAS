@@ -24,8 +24,8 @@ read ITJ-2A Start lvl_a_03
   40
 
 #lvl_a_04 (0)
-  11,L
-  12,L,Z
+  11,L,K,G
+  10,L,Z
    4,L,J
    3,L,K,G
   10,L,U,X
@@ -1569,4 +1569,4 @@ read ITJ-2A lvl_d_06 lvl_d_08
 
 read ITJ-2A lvl_d_13
 
-ChapterTime: 4:20.610(15330)
+ChapterTime: 4:20.576(15328)
