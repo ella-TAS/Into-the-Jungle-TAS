@@ -1,4 +1,4 @@
-console, load, Into The Jungle/ch2
+console load "Into The Jungle/ch2"
    1
 
 #Start
@@ -452,6 +452,7 @@ console, load, Into The Jungle/ch2
   19,R,D,X
    6
   18,R,D,X
+#c_01SHC
    1,R,J
   10,R,U,X
    1,R,J,G
