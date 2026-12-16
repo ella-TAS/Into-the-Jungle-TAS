@@ -61,16 +61,14 @@ read, ITJ-1SHC0, lvl_a_07cassette, lvl_a_08 (0)
 read ITJ-1A lvl_a_09 lvl_b_01
 
 #lvl_b_01 (0)
-   1,J
-  15,R,U,X
-  18,L
-   6
-   1,L
-  14,D
-   7,L,J
-   7,J
+  10,R
+  15,R,X
+   5,R,H
+  15,L,C
+   4
    1,L,J
-   4,J
+  17,J
+   1,L,J
   15,U,X
    1,R
    6,J,G
@@ -106,4 +104,4 @@ read, ITJ-1SHC0, lvl_h_01, lvl_b_01 (1)
 
 read ITJ-1A lvl_b_05
 
-ChapterTime: 2:03.488(7264)
+ChapterTime: 2:03.369(7257)
