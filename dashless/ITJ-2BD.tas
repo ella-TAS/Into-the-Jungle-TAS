@@ -371,18 +371,24 @@ console hard "Into The Jungle/ch2"
   25,R,D
   14,R,D,X
   26,R,J
-  15,U,X
-   2,R
-  15,R,U,X
-  19,R
-   8
-   2,R,D
-  10,R,D
-   5,D
-  20,R,D
-   4,R
-   7
-  14,R,D
+   1,R,J
+  14,U,X
+  15,R,U,C
+  21,R
+   3
+   1,D
+   1,D
+   3,D
+   1,D
+   1,D
+   5,R,D
+   1,R
+   6,R,D
+   6
+  29,R
+   5,R,D
+   3,D
+   3,R,D
    1,R,J,G
    1,R,K,G
    4,R
@@ -390,9 +396,11 @@ console hard "Into The Jungle/ch2"
    3,R
    1,R,J,G
   10,R
-  41,R,J
-   5,R,K,G
-  10,R
+  37,R,J
+   3,R,D
+   1,R
+   6,R,K,G
+   8,R
    1,R,J
   14,R
    1,R,J
@@ -1181,6 +1189,7 @@ console hard "Into The Jungle/ch2"
    3,R
    8,R,K,G
    8,R
+# 54x
    1,R,J
   15,R
    1,R,J
@@ -1316,4 +1325,4 @@ console hard "Into The Jungle/ch2"
   15,R,U,X
    6,R
  135
-ChapterTime: 3:10.536(11208)
+ChapterTime: 3:10.485(11205)
