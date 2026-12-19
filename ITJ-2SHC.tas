@@ -1,9 +1,3 @@
-#console, load, Into The Jungle/ch2, 3756, -1431, 396, -105
-#Play Veil 37
-
-#console, load, Into The Jungle/ch2, 7508, -4117
-#Play Nest 37
-
 console load "Into The Jungle/ch2"
    1
 
@@ -93,8 +87,8 @@ read ITJ-2A Start lvl_a_03
   40
 
 #lvl_a_03 (1)
-  20,R,D
-  13,R,D,X
+  19,R,D
+  14,R,D,X
    1,R,J
    1,R
   16,R,D,X
@@ -102,20 +96,17 @@ read ITJ-2A Start lvl_a_03
 
 #lvl_a_06
    3,R,D
-   2,R,J
-   5,R
    1,R,J
-   2,J
-   9,R,D,X
-   8,J
-   5,R,J
-  15,R,U,X
-  27,R
-   7,R,D
-   1,R
-   1,R,D
+   8,R
+   2
+   8,R,D,X
+   7
    5,R
-   7,R,D,X
+  14,R,U,C
+   1,L,J,G
+  21,R,D
+   8,R
+   6,R,D,X
   28,R,J
   14,R,Z
    1,R,J
@@ -187,20 +178,12 @@ read ITJ-2A lvl_a_07 lvl_a_09
 
 #lvl_a_11
    1,R
-  24,R,J
-  19,R,X
-   1
-   1,R
-   4,C
-  12,R,U,C
-   4,R,D
-   1,D
-   9,R,D
-  12,L,D
-   3,L
-   1,L,D
-  13
-   1,R
+  32,R,J
+   2,R
+  15,R,U,X
+  34,R,D
+  15,R
+   2
   15,U,X
   24,R
    6,R,Z
@@ -211,7 +194,7 @@ read ITJ-2A lvl_a_07 lvl_a_09
   40
 
 #lvl_a_12
-   8,R,D,X
+   8,R
    8,R,J
    3,R,K,G
    5,R
@@ -319,27 +302,21 @@ read ITJ-2A lvl_a_07 lvl_a_09
    9,R,J
    3,L,J
   12,R,K,G
-   3,J,G
+   5,J,G
    1,R,J
-   1,J
-   1,R,J
-   5,L,J
-   1,R,K,G
-   2,R,J,G
-Repeat 6
    1,L,J
-   1,R,J
-Endrepeat
+   4,L,K
    1,L,J
   19,L,K
-   1,L
-   1,L,K
-   2,L,G
-   5,J,G
-   6,L,J
-   2,R,J
-   2,L,J
-  24,L,X
+   3,K
+  12,J,G
+   8,K,G
+   2,L,K
+   2,R,K
+   1,J,G
+   5,L,X
+   1,L,J,G
+  13,L
   15,L,U,C
    6,L
    5,R
@@ -361,7 +338,6 @@ Endrepeat
   40
 
 #lvl_b_01
-#Veil
    3,R
    7,R,D,X
    1,R,J,G
@@ -504,18 +480,20 @@ Endrepeat
 #lvl_b_08
    8,L,D,X
    1,L,J
-   8,L,D
-  18,L,J
-  15,L,X
-  15,L,C
-   3
-   1,L
-  15,L,X
-   3,L
-  15,L,U,X
+   7,L
+   7,L,D,J
+   4,L
+   1
+  12,L,U,X
+   1,L,J,G
+   1,L,K,G
+  18,L,D
+   1,D
+  18,L,X
+  15,L,U,C
   36,L,D
-   5,L
-   2,L,D
+   4,L
+   3,L,D
    4,Z
    1,L,J
    1,L
@@ -619,12 +597,15 @@ Endrepeat
 #lvl_b_cassette
    1,L,J
    5,L
-  22,L,J
-  20,L,D
-  12,L,U,Z
-   1,R,J,G
-   4,L,J
-  21,L
+   7,L,J
+   7,L
+   2,L,K
+   6,L
+   1,L,K,G
+   1,L,J,G
+  28,L,D
+   3,L
+  14,L,U,X
  257
    1,J
  123
@@ -644,22 +625,20 @@ Endrepeat
    4,R
    3
   15,R,U,Z
-   9,L
-   2
-   4,L,D
+  14,L
+  11,D
+   3,R,D
+   7,R
+   9,R,J
   20,R,D
-   4,R
-   1,L
-   3,L,D
-   5,L
-  15,R,U,X
-   2,L
-  24,R,D
    1,S,N
    1,D,J
   34
-  13,R,D
-   6,R
+  15,D
+   4,Z
+   2,R,J
+   5
+   3,K
    1,R,J
   40
 
@@ -716,8 +695,8 @@ Endrepeat
 #lvl_b_02 (3)
    9,L
    6,J,G
-   1
-   6,K
+   5
+   2,K
   14,U,X
   40
 
@@ -833,35 +812,30 @@ read ITJ-2A lvl_b_15 c_01SHC
   15,R,X
   13,R
   96,L
-   6,L,Z
+   4,Z
    1,L,J
-   3,L
+   5,L
   40
 
 #lvl_c_02 (1)
-   1
-   3,L
-  11,L,J
-   5,L
+   1,L
+   9,L,J
+   9,L
+   1,K
   15,L,U,X
   15,U,C
   15,U,X
   15,U,C
   38,L,U,X
-   1,L,D
-   2,L
-   7,L,D,X
-   8,L
+   7
   15,U,X
-  25,D
-  15,L,D
-   2,L
+  22,D
+  19,L,D
   10,R
   15,R,U,X
   15,R,U,C
-   3,J,G
-   6,R
-   1,L
+   3,R,J,G
+   7,R
    4,R,Z
    1,R,J
    8,R,K,G
@@ -886,9 +860,9 @@ read ITJ-2A lvl_b_15 c_01SHC
    1,R,J
    5,R
    1,L,K
-   1,L
-  17,L,D
-  18,R,D
+  18,L,D
+  13,R,D
+   5,R,D
   24,R,X
   15,R,D,C
    3,R,D
@@ -928,17 +902,19 @@ read,ITJ-2A,lvl_c_05,lvl_c_08 (1)
    1,L,J
    7,L
    3,L,J
-   5,L
-   1,L,K
    6,L
+   1,L,K
+   1,L
+   1,L,K
+   3,L
   15,U,X
   15,U,C
    1,L,J,G
-   7,L
-  10,L,D,X
-   7,L,J
-   7,L,K,G
-   9,U,X
+   7
+  10,L,X
+   6,L,J
+   5,J
+   8,U,X
   43
 
 #lvl_c_10
@@ -953,7 +929,7 @@ read,ITJ-2A,lvl_c_05,lvl_c_08 (1)
    1,L
    5,L,J,G
   12,R,J
-  15,L,Z
+  15,L,X
   15,L,C
    7,L
   15,D
@@ -1063,21 +1039,23 @@ read,ITJ-2A,lvl_c_05,lvl_c_08 (1)
 
 #lvl_c_09 (2)
    2,R,J
-  15,U,X
-  12,L,K,G
-   3,J,G
-   1,K
+  14,U,X
+  11,R,J
   40
 
-#Nest
+#lvl_c_12
+   1,K
+  10,L,J
+  10,L,X
+  14,J
 
-read ITJ-2A lvl_c_12 lvl_d_03
+read ITJ-2A c_12SHC lvl_d_03
 
 #lvl_d_03
    1,R,J
    6,R
-   1,R,J
-  15,R,K
+   1,R,K
+  15,R,J
   13,U,X
   17,L,J
    1,L,K,G
@@ -1102,36 +1080,30 @@ read ITJ-2A lvl_c_12 lvl_d_03
    5,R
    2
    5,R
-   5,L,D
-  14,R,D
-   8,D
-  15,R,U,Z
-   1,L,J,G
-   1,L,K,G
-   1,L,J,G
-   4,R,J
-   2,L,J
-   4,J
-   1,L,J
-   1,K
-   1,J,G
-  22,R,J
-   2,R,K
-  11,R,Z
+  21,R,D
+   1,G
+   1,R,J,G
+  11,R
+   2
+   1,G
+   9,R,J,G
+   8,U,Z
+  14,R,J
+   3,R
+   2,R,J,G
+   6
+   1,R
+  11,R,D,X
    3,R,J
-  13,L,J
-   2,L,J
-   2,L
-   1,L,K
-   1,L
-   1,L
-   1,L
-  11,L,D
-   4,R,D
-   2,R
-  15,R,Z
-   7,R,D
-  15,U,X
+  14,L,J
+  13,L
+   5,L,D
+   3,R,D
+   1,R
+   1,R,D
+   1,R
+  21,R,X
+  15,U,C
   26,R,D
    7,R,Z
    1,R,J
@@ -1196,26 +1168,20 @@ read ITJ-2A lvl_c_12 lvl_d_03
   14,L,Z
    1,L,J
   25,L,D,X
-   4,L
+  11,L
    1,L,J
-   3,L
-   8,L,D,X
-   1,L,J,G
-   7,L
+   1,L,K
    1,L,J
-   2,L
-   1,R
-   5,L,J
+   8,L,K
    5,L
-   3,L,J
-   2,L,K,G
-   4,L
-   1,K,G
-   4,R
-  15,L,U,X
-   7,L
-   4,X
-  44,R,D,X
+   1,L,K
+   2,L
+   5
+   6,R,D,J
+   1,L,J
+  22,L,U,X
+   4,C
+  44,R,D,C
    3,R
    1,R,D
   30,R,J
@@ -1282,32 +1248,8 @@ read ITJ-2A lvl_c_12 lvl_d_03
    6,R,D,X
   40
 
-read ITJ-2A lvl_d_06 lvl_d_08
+read ITJ-2A lvl_d_06 d_08SHC
 
-#lvl_d_08
-   3,J
-   2,K
-  11,L,J,G
-   4,K
-   6,J,G
-   1,R,J
-   1,L,J
-   1,K,G
-  13,R,K
-  15,R,X
-  29,R
-   6,R,D
-   1,R,D
-   1,R
-   3,R
-   9,R,D,X
-  14,R
-  15,R,U,X
-  35,R,D
-  15,R,U,Z
-   5,R
-   5,R,J,G
-   7,R
   10,R,X
    5,J
   12,U,X
@@ -1519,36 +1461,30 @@ read ITJ-2A lvl_d_06 lvl_d_08
    2,R
    2,R,J,G
    2,J
-   1,R,J
-  10,R,Z
-   1,R,J
-   2,J
-   1,R,K,G
-   9,R
-  12,R,J,G
-   8,G
-  12,J,G
-   8,G
-  15,R,J,G
-  15,U,X
-   5,R
-   6,L,G
-  12,J,G
-   8,G
-   1,J,G
-   1,R,J
-  13,L,J
-  15,U,X
-  12,L,G
-  12,J,G
-   8,G
-  14,L,J,G
-  10,R,J,G
+   1,R
+  10,R,X
+   3,R,J
+  11,R,K,G
+   2,J,G
+   6,R,J
+   4,L,J
   12,K,G
-   8,G
-   2,K
-  60,L,D
-  43,D
+  12,J,G
+  11,K,G
+   1
+  16,U,X
+  35,L,J,G
+   2,J
+   1,L,J
+   1,L,K,G
+  11,L,J,G
+  15,U,X
+   1,L,J,G
+  15,R,J
+   6,R
+  47,D
+  48,L,D
+   4,D
   40
 
 #lvl_d_10 (1)
@@ -1569,4 +1505,4 @@ read ITJ-2A lvl_d_06 lvl_d_08
 
 read ITJ-2A lvl_d_13
 
-ChapterTime: 4:20.576(15328)
+ChapterTime: 4:18.060(15180)
