@@ -1029,17 +1029,16 @@ read,ITJ-2A,lvl_c_05,lvl_c_08 (1)
    1,J
    3,L,J
    7,L
-  12,L,X
-   3,R,J
-  11,R,U,X
-   8,R,J,G
-   6,R
+   1,L,J
+  14,L,Z
    1,R,J
-  11,R,D,X
+  13,R,U,X
+   2,R,J,G
+  12,R
    1,R,J
-   7,R
+  14,R,D,X
    1,R,J
-  22,R,D,X
+  21,R,D,X
    1,R,J
   40
 
@@ -1513,4 +1512,4 @@ read ITJ-2A lvl_d_06 d_08SHC
 
 read ITJ-2A lvl_d_13
 
-ChapterTime: 4:18.060(15180)
+ChapterTime: 4:18.009(15177)
