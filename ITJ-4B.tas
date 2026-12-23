@@ -1,41 +1,36 @@
-#console, hard, Into The Jungle/ch4, 1516.7, 832
-#Play Maze 37
-
-console, hard, Into The Jungle/ch4
+console hard "Into The Jungle/ch4"
    1
 
 #Start
 #lvl_0a_01
   84
-   4,R,Z
-   2,R,J
-   8
-   1,R,J
    4,Z
    1,R,J
-   7,R
-   3,R,J
+   1
+   4,R,K
+   5
+   5,R,D,X
+   1,R,J
+   6,R
+   2,R,J
+   1,R
    5,R,D,X
    1,R,J,G
   11,R
-   6,R,J
-  10,R
+   7,R,J
+   9,R
    6,R,U,Z
   40
 
 #lvl_0a_02
-   8,R,U,Z
+   8,R
    1,L,J,G
-  18,R,J
+  19,R,J
+   1,R
+   1,R,K
    2,R
-   1,R,J
-   2,R
-   4
-#helpful rounding
-#errors :)
-  15,U,X
-  15,R,Z
-   6,L,D,X
+  24,R,U,X
+   6,L,D,C
    1,R,J
    6,R
   12,R,J
@@ -43,46 +38,37 @@ console, hard, Into The Jungle/ch4
   43
 
 #lvl_0a_03
-   8,R,D,X
-  18,R,J
+   8,R
+   7,R,J
   11,R
    1,R,J,G
-   2,R
+   1,R,K,G
+  10,R
    6
-   1,R
-   1,R,J
   15,D,X
+  18,D
+  26,L,D
    1,L
-  16,D
-  21,L,D
-   8,L
-   1,L,D
-   6,L,X
+   7,L,X
    3,L,J,G
-  20,L,D
-  19,R,D
-   3,R
+  22,L,D
+  20,R,D
    5,L
    5,R,U,X
-  29,R,G
-   8,R,J,G
-   7,R
-   1
-   1,R,J
+  27,R
+   1,R,J,G
+   3,R,K,G
    6,R
+   3,R,K
+   2,R
    1,R,J,G
    1,R,K,G
-   9,R
-   2,R,J
-   4,R
-   8,D
-   4,R,D
-   2,R
+  15,R,D
+  14,D
   18,R,D,X
   15,R,D,C
    3,R,D
-   2,R
-   1,R,D
+   1,R
    6,R,Z
    2,R,J
    1,R,K,G
@@ -113,7 +99,7 @@ console, hard, Into The Jungle/ch4
    7,R,D,X
   40
 
-#lvl_0a_04
+#lvl_0a_05
    8,R,D,X
    3,R
   11,R,U,X
@@ -223,9 +209,8 @@ console, hard, Into The Jungle/ch4
   18,R,D
   40
 
-#lvl_0b_03
+#lvl_0b_03 (0)
   17,R,D
-#Maze
    6,R,Z
    1,R,J
    7,R
@@ -233,7 +218,7 @@ console, hard, Into The Jungle/ch4
   12,R,D,X
   40
 
-#lvl_0b_04
+#lvl_0b_04 (0)
    2,R
    1,R,J
   11,R,D,X
@@ -316,27 +301,26 @@ console, hard, Into The Jungle/ch4
   14,L,D,X
    3,L,J
   11,L,Z
+   5,L,K,G
+   3
+   2,L,J
+   5,L,K,G
+   8,L,J,G
+   1,L,K,G
+  13,L,U,X
    5,L,J,G
-   3,L
-   6,D,J
-   9,L,J
-  14,L,U,X
-   5,L,J,G
-   1,L
-   1,L,K
-   4,L
-   3,L,J
-   4,L
+   6,L,D
+   1,J
   15,D,X
    2,R,D
    6,D
   16,L,D
-   4,L,Z
+   4,Z
    1,L,J
    5,L
   40
 
-#lvl_0b_03
+#lvl_0b_03 (1)
    1,L
    1,L,J
    6,L
@@ -386,7 +370,7 @@ console, hard, Into The Jungle/ch4
   40
 
 #lvl_0b_06
-   1,L,D,X
+   1,L
    6,L,J
    5,L,K,G
    2,L
@@ -400,20 +384,10 @@ console, hard, Into The Jungle/ch4
   15,L,X
   12,L
    3,G
+Repeat 7
    1
    1,G
-   1
-   1,G
-   1
-   1,G
-   1
-   1,G
-   1
-   1,G
-   1
-   1,G
-   1
-   1,G
+EndRepeat
    6,L
    1
    1,L
@@ -432,7 +406,7 @@ console, hard, Into The Jungle/ch4
    6,R,D,X
   43
 
-#lvl_0b_03
+#lvl_0b_03 (2)
    7,R
    6,R,J
    2,R,K,G
@@ -461,7 +435,7 @@ console, hard, Into The Jungle/ch4
    1,R,J
   40
 
-#lvl_0b_04
+#lvl_0b_04 (1)
   13,R,D,X
    1,R,J
   12,R,D
@@ -519,7 +493,7 @@ console, hard, Into The Jungle/ch4
    5,R
   40
 
-#lvl_0b_04
+#lvl_0b_04 (2)
    1,R
    1,R,J
    6,R,D,X
@@ -592,7 +566,7 @@ console, hard, Into The Jungle/ch4
   12,U,X
   40
 
-#lvl_0b_04
+#lvl_0b_04 (3)
   18,L,J
    9,L,K,G
   12,R,J
@@ -633,12 +607,12 @@ console, hard, Into The Jungle/ch4
    9,R,D
   40
 
-#lvl_0b_04
+#lvl_0b_04 (4)
   16,R,D
   15,R,D,X
   30,D
   26,R,D
-   4,R,Z
+   4,Z
    5,R,J
   10,R
    1,R,J
@@ -756,7 +730,7 @@ console, hard, Into The Jungle/ch4
   43
 
 #lvl_0c_03
-   5,R,D,X
+   5,R
    1,R,J
   14,R,D,X
    1,R,J
@@ -796,38 +770,24 @@ console, hard, Into The Jungle/ch4
   43
 
 #lvl_0c_04
-   1,R,D,X
+   1,R
    1,R,J
   11,R,D,X
    3,R,J
    6,R
    1,R,J
-  22,D
-   1,R,D
-   1,D
-   1,R,D
-   1,R,G
+  26,D
+   9,R,Z
    1,R,J,G
-  14,R
-   1,R,G
-   1,J,G
-   1,R,J
-   9,R
-   2,L,G
-  11,R,J
-   1,R,K
-   1,R,J
-   4,R
-   1,R,J
-   4,R,K
-  22,R,D
-  18,R,X
-   4,R
-  18,R,U,C
-   8,R,X
+   5,R,K,G
+   7,R
+  22,R,K
+   5,R,D
+  18,R,U,X
+   8,R,C
    8,R,J,G
    6,R
-   3,R,J
+   3,R,K
    6,R
   14,R,Z
    1,R,J
@@ -1022,19 +982,20 @@ console, hard, Into The Jungle/ch4
    1,R
    9,R,D,X
    3,R,J,G
-  19,R,D
-  11,R,J
-   4,J
-   3,R,J
-  15,R,U,X
-  11,L
-   1,G
-   1,R,J
-  19,R,K
-  10,L,K,G
-  25,R,J
-  15,R,X
-  19,R,D
+  10,R
+   2
+   7,R
+  10,R,J
+  16,R,U,X
+   1,L
+   1,J,G
+   4
+  14,R,U,X
+   1,R,J,G
+   7,R,K,G
+   5,R
+   2,R,K
+  13,R
    4,Z
    1,R,J
    6,R
@@ -1108,15 +1069,19 @@ console, hard, Into The Jungle/ch4
   15,R,D,X
   10,U,C
    2,R,J
-   2,R
-   1,R,K,G
+   1,R
+   2,R,K,G
    7,R
    4,Z
    1,R,J
-  29,R,D
-  55,R,U,X
-   4,J,G
-  14,K
-  66,L,J
+  28,R,D
+  63,R,U,X
+   6,J,G
+   7,K
+   1,J
+   1,K
+   1,J
+   1,K
+  59,J
 
-ChapterTime: 1:59.119(7007)
+ChapterTime: 1:56.739(6867)
