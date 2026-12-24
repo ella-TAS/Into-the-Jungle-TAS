@@ -187,12 +187,7 @@ console hard "Into The Jungle/ch2"
    8,L
    1,N
    1,J
-  14
-   9
-   1,L
-   1,D
-   1
-   1,R
+  27
   20,J
   15,D
    1,J
@@ -212,7 +207,8 @@ console hard "Into The Jungle/ch2"
    8,L
    3
    5,R,X
-  28,R
+  27,R
+   1
   14,R,Z
   22,R,J
    9,R

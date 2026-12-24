@@ -1,4 +1,4 @@
-console, load, Into The Jungle/ch1, d_01
+console load "Into The Jungle/ch1" d_01
    1
 
 #Start
@@ -97,7 +97,6 @@ Endrepeat
    3,D
    9
 MidwayChapterTime: 0:09.877(581)
-#0:10.081(593)
    1,S,N
    1,U,J
    1,O
