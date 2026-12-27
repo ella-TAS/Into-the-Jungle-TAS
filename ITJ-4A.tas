@@ -19,7 +19,7 @@ console load "Into The Jungle/ch4"
   40
 
 #lvl_a_02
-   8,R,D,X
+   8,R
    2,R,J
   14,R,D,X
    1,R,J
@@ -31,9 +31,7 @@ console load "Into The Jungle/ch4"
   12,R,Z
    3,R,J
   10,R,D,X
-   1,L,J
-   3
-   1,L,J
+   5,L,J
    5,L
    1,L,J
    3,L
@@ -60,41 +58,46 @@ console load "Into The Jungle/ch4"
   11,R
    1,L
    3,R
-  43,L,D
+  36,L,D
+   7,L
   22,L,X
   14,L,C
    1,L,J,G
-   7,L
-   1,L,J
-  20,L,D
-   8,D,X
+  22,L,D
+   5,R,D
+   1,R
+   4,R,D,G
   43
 
 #lvl_a_04
-  33,R,D
-  12,R,Z
+  31,R,D
+  13,R,Z
    1,R,J
-   3,R
-   1,R,K
-   3,R
-  13,R,J
-  14,R,U,X
-   4,R,J,G
    7,R
+  12,R,J
+  14,R,U,X
+   1,J,G
+   1,L,J
+   1,R,K,G
+   1,R,J,G
+   1,R,K,G
+   4,R
+   1
+   2,R
    7,R,Z
    1,R,J
+   1,R
+   1,R,K
    6,R
    1,R,J
-   7,R,D,X
+   5,R,D,X
   43
 
 #lvl_a_06
-   7,R,D,X
-   1,R,J
-   5,R,D,X
+   9,R
    2,R,J
-  13,R,D
-   8,R,J
+  12,R,D
+   9,R,J
   14,U,X
   13,R,J
   43
@@ -108,13 +111,9 @@ console load "Into The Jungle/ch4"
    6,R
   10,R,Z
    1,R,J
-   3
-   4,R
-   1,R,K
-   2,R
-  21,R,J
-  15,U,X
-   1,R
+  10,R
+  20,R,J
+  16,U,X
   11,J
   43
 
@@ -205,7 +204,7 @@ console load "Into The Jungle/ch4"
   40
 
 #lvl_b_02
-   8,R,U,X
+   8,R
   15,R,Z
    1
    1,L,J,G
@@ -292,55 +291,49 @@ console load "Into The Jungle/ch4"
   11,R,J
    2,L,J
    1,L,K,G
-   1,L
+   1
   14,L,D,X
   40
 
 #lvl_b_06
-   1,L,D,X
-   3,L,D
-   3,L,D,J
-   2,L
+   4,D
    1,L,J
    1,L
-  15,L,D,X
-   4,L,D
-   1,D
+   2
+  16,L,D,X
+   6,L,J,G
+   2,L
   43
 
 #lvl_b_07
-   1,D
-   3,J
-   8,L,J
-   1,L,K,G
    4,L
-  10,R,Z
-   1,L,J
+   3,L,K
    7,L
-  15,D,X
-   1,R,D
+   7,R,Z
+   1,L,J
+   6,L
+   1,J
+  19,D,X
    3,L,D
-   1,L
-   1,R
-   3,R,D
-   1,R
-   1,R,D
-   4,L,D
    2,R,D
-  18,L,X
-  15,L,D,C
-   6,R,D
-  24,R
-   3,R,D
+   1,R
+   5,R,D
+   5,D
+   1,R,D
+   4,X
+   2,L,D,X
+   4,L,J
+  15,L
+  15,D,X
+  14,R,D
    2,R
    1,R,D
    1,R
-   7,R,X
+   5,R,X
    4,J
    3,L
-  10,R
-   2,L
-   4,Z
+  12,R
+   6,L,Z
    1,R,J
    6,R
    1,R,J
@@ -358,10 +351,10 @@ console load "Into The Jungle/ch4"
   16,R
   11,R,J
    8,R
+# bad Y subpixel
    1,R,K,G
   33,R,D
    6
-# bad subpixel
    5,R,X
    1,R,J,G
   23,R,D
@@ -458,7 +451,6 @@ console load "Into The Jungle/ch4"
   40
 
 #lvl_c_01
-#Maze
   10,R,Z
    1,L,J
    4,L
@@ -858,7 +850,6 @@ EndRepeat
 
 #lvl_c_13
   11,R
-#Collapse
    6,R,Z
    1,R,J
    7,R
@@ -918,84 +909,70 @@ EndRepeat
   43
 
 #lvl_d_03
-   2,R,D
-   1,R,J
-   5,R
-   2,R,J
-   5,R
+   2,R
+   1,R,D,J
+   6,R
+   2,R,K
    1
+   4,R
   14,R,U,X
    1,R,J,G
    1,R,K,G
-   2
+   7,R
+   1,R,J
+  11,R,D,X
+   1,L,J,G
+   3,R,J
    1,R
-   1
-   4,R
-   1,D
-  10,R,D,X
-   1,R,J,G
-   3,R,K,G
-   3,R
-  43
+  40
 
 #lvl_d_04
-   2,R
-   1,R,J
-  14,R,D
+  21,R,D
    2,L,D
    4,R,D
-   2,R
+   3,R
+   2,D
+  15,R,X
+   1
    1,R
-   1,D
-   1,D
-  15,R,Z
-   2
    4,Z
    1,R,J
    6,R
-  11,R,J
-  10,R
-   1,R,K,G
-  18,R,J,G
-   1,R
-   2,R,J
-   6,R
-  14,R,Z
    1,R,J
+   8,R
+   1,R,K
+   1,R
+  13,R,U,Z
+   1,R,J,G
+  11,R,K,G
+   5,R
+   9,R,K
    6,R
+   1,R,J
+  14,R,D,X
    1,R,J
   15,R,D,X
-   7,R,D
-   1,R,J
-   5,R,D,X
+   6,R
   43
 
 #lvl_d_05
-   9,R,D,X
-   4,J
-   8,U,Z
+   1,R
+  15,R,D,J
+   5,U,X
    1,J
   12
    1,R
-   7,R,Z
+   8,R,Z
    8,R,J
-   5,R
-   2,R,J
-   4
-   1,R
-   6,L,Z
+  11,R
    1,R,J
-   8,R
-   7,R,J
-   2,R
-  11,R,D,X
-   1,R,J,G
-   3
-   6,R
-  20,R,J
-  10,R
-   5
-  14,R,X
+  13,R,D,X
+   4,R,J
+   9,R
+   1,R,J
+  13,R,D,X
+  30,R,J
+  14,R,Z
    1,L,J
   14,L,Z
    1,R,J
@@ -1013,7 +990,7 @@ EndRepeat
   46
 
 #lvl_d_06
-   2,R,D,X
+   2,R
    2,R,J,G
   12,R
    5,R,D
@@ -1039,11 +1016,10 @@ EndRepeat
    6,R
    4,R,J
    4,R
-  15,R,D,X
-   1,R,D
+  16,R,D,X
    1,R,J,G
    7,R
-   1,R,J
+   1,R,K
    3,R
    1,R,J
    4,R
@@ -1058,7 +1034,7 @@ EndRepeat
    1,R,J,G
    5
    2,R
-   1,R,J
+   1,R,K
    3,R
    4,R,J
   15,R,D,X
@@ -1096,9 +1072,12 @@ EndRepeat
    1,R,J,G
    5,R,K,G
    2,R
-   1,R,J
+   1,R,K
    4
-  17,R,D
+  14,R,D
+   1,D
+   1
+   1,R,D
    7,R,U,Z
    1,L
    7,J,G
@@ -1115,33 +1094,25 @@ EndRepeat
   43
 
 #lvl_d_09
-   3,R,D,X
-   1,R,D
+   4,R
    3,R,J
    5,R
-   3,R,J
+   3,R,K
    8,R
   14,R,U,X
-   1,R,J,G
-  13,R,D,X
-   7,R,J
-  11,R
-   3,R,J
+  13,R,J,G
+   2,J,G
+   1,R,K,G
+   3,R
   15,R,D,X
-   1,R,D
-   5,R
-   2,R,D
-  15,R,U,Z
-   1,R,J,G
-   1,L
-   6,R
-   6,L,D,X
-   1,R,J
-   6,R
-   8,R,J
+   1,D,J
    2,R
   15,R,D,X
-   7,R
+   4,R
+  12,R,U,Z
+   6,R,J,G
+  27,R,D
+   1,R
    1,R,J
   14,R,D,X
   43
@@ -1241,48 +1212,36 @@ Endrepeat
   15,R,D,X
   10,R
   12,R,D
-   6,R,Z
+   6,R,J
+  14,L,D,X
    1,R,J
+   5,R,D,X
+   1,R,J,G
+   6,R
+   1,R,K
    7,R
-   1,R,J
-  13,R,D,X
-   1,R,J
-   2,R
+   8,R,J
   43
 
 #lvl_d_12
-   1,R
-   1
-   3,R
    1,R,J
-  14,R,D,X
-  13,R,J
+   3,R
+  15,R,D,X
+   5,R,J
   18,R,D,X
-  19,R
+  15,R
   14,R,X
    1,R,J,G
-   3,R,K,G
-   6,R
-   1,R,J
-   8,R
-   7
-  14,R,X
+  17,R,K,G
+  14,R,D,X
    1,R,J,G
-   3,R,K,G
-   5,R
-   3,R,J
-   3,R
-   9,R,D,X
-   1,R,J
-   6,R
+   2,R,K,G
+   9,R
+   9,R,J
+  16,R,D,X
    7,R,J
   15,R,D,X
-   7,R,J
-  15,R,D,X
-   1,R,J
-   2,R
-  15,R,D,X
-   6,R,D
+  14,R,D,C
   43
 
 #lvl_d_13_outro
@@ -1291,4 +1250,4 @@ Endrepeat
    1,D,J
   18
 
-ChapterTime: 2:26.625(8625)
+ChapterTime: 2:25.316(8548)
